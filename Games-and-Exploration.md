@@ -17,7 +17,7 @@ Our games are accessible on all browsers including on mobile
 
 # **How to use**
 
-![image](uploads/0f149c250481b717d98e31601b355ac3/image.png)
+![image](https://github.com/jananiRaguram/gaming-site/assets/47528135/0e4655c6-1c36-472e-b3d2-3f1f59259329)
 
 The home page of our website displays a welcome message and a top navigation bar. Clicking on "About Me" will display a drop-down menu of all team members' About Me pages. Similarly, clicking on "Game Engines" will display a drop-down menu of game engines we have tested. Our games can be access through the home page or using the "Games" dropdown.
 
@@ -31,4 +31,4 @@ To login to your account navigate to the login page using the top navigation bar
 
 The games that have a leaderboard are Buzz Words and Memory Match Up, which can be accessed through the navigation bar or at the end of each game. 
 
-![image](uploads/6d88e3cbc2521312ae8c7c403ba4b81f/image.png)
+![image](https://github.com/jananiRaguram/gaming-site/assets/47528135/d3710e5b-1863-4fcb-a2a7-d5940e78f053)
